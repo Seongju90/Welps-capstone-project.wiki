@@ -30,6 +30,10 @@ Welps is a Yelp Clone, which allows users to search a variety of different resta
 - Users logged in, will be able to view of a list of their favorites in their profile.
 - Users can removed restaurants from their list of favorites. 
 
+#Bonus Features
 ## Search 
 - Users will be able to search for a restaurant using the search bar.
 - Users will have access to pre-made filters to filter out listings from their search. 
+
+## Google Maps
+- Users will be able to view the location of the restaurant using the google maps API.

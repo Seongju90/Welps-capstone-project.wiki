@@ -1,4 +1,12 @@
 ## Restaurants
-- An owner of a restaurant will be able to create a restaurant
-  * POST /api/restaurants
+* GET /api/restaurants
+* POST /api/restaurants
+* PUT /api/restaurants/:restaurantId
+* DELETE /api/restaurants/:restaurantId
+
+## Reviews
+* GET /api/reviews
+* POST /api/reviews
+* PUT /api/reviews/:reviewId
+* DELETE /api/reviews/:reviewId
 

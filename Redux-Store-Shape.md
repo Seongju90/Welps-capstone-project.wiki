@@ -1,3 +1,4 @@
+```js
 store = {
   session: {},
   restaurants: {
@@ -19,3 +20,4 @@ store = {
     },
   },
 };
+```
